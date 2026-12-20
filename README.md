@@ -1,4 +1,4 @@
-## RBA2X0-SPK-Ver
+## RBA2X-SPK-Ver
 
 Credits to _xROS for creating RBA2X and the initial xdelta patch builds.
 
