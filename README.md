@@ -18,7 +18,8 @@ This can be changed in Option > Game Rules
 
 - Accuracy has been validated between the stock and patched iso ran simultaneously, and this version is confirmed working on hardware. Multiple bugs/states that commonly break between emulation and PSP were also tested to check accuracy.
 
-To use - Patch your game with xdelta UI and this patch.
+##To use 
+- Patch your game with xdelta UI and this patch.
 
 
 OPTIONS:
