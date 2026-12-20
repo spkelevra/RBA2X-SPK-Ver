@@ -18,7 +18,7 @@ This can be changed in Option > Game Rules
 
 - Accuracy has been validated between the stock and patched iso ran simultaneously, and this version is confirmed working on hardware. Multiple bugs/states that commonly break between emulation and PSP were also tested to check accuracy.
 
-##To use 
+## To use 
 - Patch your game with xdelta UI and this patch.
 
 
@@ -26,13 +26,15 @@ OPTIONS:
 To turn auto-guard back on for training or single player: Toggle in Option > Game Rules > Set Auto-Guard to Vanilla
 
 
-Known bugs:
+## Known bugs:
 
 -Training: Hitbox viewer and Frame Bar can't be active at the same time, freezes game on console. Works in PPSSPP.
 -Training: Display Settings can disappear with certain variables selected
 -Training: Some visual glitches/artifacts with overlay in use on hardware (PSP)
 -Training: switching Game Rules in training room can cause Dummy block settings to break
 
+
+## Patch Notes 
 
 Changes in v0.5e SPK Ver 
 (0.5e console menu fixes and no balance changes + 0.5a balance, removal of RBA2X balance)
