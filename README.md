@@ -3,14 +3,13 @@
 Credits to _xROS for creating RBA2X and the initial xdelta patch builds.
 
 - The original patch adds multiple QoL adjustments for the training room, including Frame Meter, enables hitboxes etc, their change log is at the bottom.
+- It also adds balance changes and the ability to disable auto-block
+- This modification of the patch is focused on retaining the games vanilla playstyle with these enhancements, along with the option of disabling auto-block, which enables standard fighter left-right blocking in VS mode.
 
 
 <img width="1707" height="1075" alt="image" src="https://github.com/user-attachments/assets/b70efa56-0802-45b7-a01e-6f07ba3e6483" />
 
 
-
-- It also adds balance changes and the ability to disable auto-block
-- This modification of the patch is focused on retaining the games vanilla playstyle with these enhancements, along with the option of disabling auto-block, which enables standard fighter left-right blocking in VS mode.
 
 
 
