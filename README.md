@@ -29,8 +29,11 @@ To turn auto-guard back on for training or single player: Toggle in Option > Gam
 ## Known bugs:
 
 -Training: Hitbox viewer and Frame Bar can't be active at the same time, freezes game on console. Works in PPSSPP.
+
 -Training: Display Settings can disappear with certain variables selected
+
 -Training: Some visual glitches/artifacts with overlay in use on hardware (PSP)
+
 -Training: switching Game Rules in training room can cause Dummy block settings to break
 
 
