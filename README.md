@@ -19,7 +19,26 @@ This can be changed in Option > Game Rules
 - Accuracy has been validated between the stock and patched iso ran simultaneously, and this version is confirmed working on hardware. Multiple bugs/states that commonly break between emulation and PSP were also tested to check accuracy.
 
 ## To use 
-- Patch your game with xdelta UI and this patch.
+- Patch your game with xdelta UI and this patch. More instructions on this below.
+- This is an xdelta patch. It does not contain the game; you need your own dump
+of the Japanese PSP release.
+
+Required original ISO
+  Kateikyoushi Hitman Reborn! Battle Arena 2 (JPN, PSP)
+  Size : 964,591,616 bytes
+  MD5  : 8d153546934a94df9019cf54589cbd19
+  CRC32: 25D07046
+
+How to apply
+  Windows: Delta Patcher (or xdelta UI) - pick the original ISO as source,
+           RBA2X_v0.6a.xdelta as the patch, then Apply.
+  Browser: Rom Patcher JS (marcrobledo.com/RomPatcher.js) - load the ISO and the patch.
+  Command line: xdelta3 -d -s original.iso RBA2X_v0.6a.xdelta patched.iso
+
+Patched ISO should be
+  MD5  : 8a193ea1b1cd0748f8c2d7526a03bc0c
+  CRC32: 324A5982
+
 
 
 OPTIONS:
